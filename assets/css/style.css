@@ -1167,3 +1167,30 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 }
 /* Anchor destinations receive focus for assistive technology, without a page-wide ring. */
 section[tabindex="-1"]:focus { outline: none; }
+
+/* Public legal pages use the existing landing page design tokens. */
+.legal-header { position: relative; z-index: 2; background: var(--thm-black); }
+.legal-header-inner, .legal-footer-inner { min-height: 88px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.legal-header .brand-name { font-size: 26px; }
+.legal-header .brand-web { font-size: 12px; }
+.legal-home, .legal-footer a { color: var(--thm-white); }
+.legal-home:hover, .legal-footer a:hover { color: var(--thm-base); }
+.legal-main { min-height: 70vh; padding: 80px 0; background: var(--thm-f6); }
+.legal-document { max-width: 960px; padding: 52px clamp(24px, 6vw, 76px); border-radius: 18px; background: var(--thm-white); box-shadow: 0 8px 35px rgba(37,44,75,.08); }
+.legal-eyebrow { color: var(--thm-color); font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
+.legal-document h1 { margin: 10px 0 18px; font-size: clamp(32px, 5vw, 46px); font-weight: 700; }
+.legal-intro { font-size: 18px; }
+.legal-date { margin: 18px 0 34px; color: var(--thm-gray); font-size: 14px; }
+.legal-document h2 { margin: 32px 0 12px; font-size: 21px; font-weight: 600; }
+.legal-document p, .legal-document li { line-height: 1.85; }
+.legal-document ul { padding-left: 24px; list-style: disc; }
+.legal-document li { padding-left: 5px; margin-bottom: 8px; }
+.legal-footer { background: var(--thm-black); }
+.legal-footer-inner { min-height: 76px; }
+.legal-footer nav { display: flex; flex-wrap: wrap; gap: 24px; }
+@media (max-width: 575px) {
+ .legal-header-inner, .legal-footer-inner { align-items: flex-start; flex-direction: column; justify-content: center; padding-top: 18px; padding-bottom: 18px; }
+ .legal-main { padding: 32px 0; }
+ .legal-document { padding: 30px 22px; }
+ .legal-footer nav { gap: 12px 20px; }
+}
